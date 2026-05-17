@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="Ejercicio.frmSumarRestar">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="e3497" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="fdbe5" class="javax.swing.JRadioButton" binding="rbuttonSumar">
+            <constraints/>
+            <properties>
+              <selected value="true"/>
+              <text value="Sumar"/>
+            </properties>
+          </component>
+          <component id="b80c1" class="javax.swing.JRadioButton" binding="rbuttonRestar">
+            <constraints/>
+            <properties>
+              <text value="Restar"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="ec188" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="482f8" class="javax.swing.JTextField" binding="textField1" default-binding="true">
+            <constraints/>
+            <properties>
+              <preferredSize width="100" height="34"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <component id="41df9" class="javax.swing.JTextField" binding="textField2" default-binding="true">
+            <constraints/>
+            <properties>
+              <preferredSize width="100" height="34"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="5c398" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="South"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="5deb6" class="javax.swing.JLabel" binding="lblResultado">
+            <constraints/>
+            <properties>
+              <text value="Resultado"/>
+            </properties>
+          </component>
+          <component id="43668" class="javax.swing.JButton" binding="ButtonGenerar">
+            <constraints/>
+            <properties>
+              <text value="Generar"/>
+            </properties>
+          </component>
+          <component id="69399" class="javax.swing.JButton" binding="ButtonSalir">
+            <constraints/>
+            <properties>
+              <text value="Salir"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
